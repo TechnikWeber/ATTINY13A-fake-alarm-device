@@ -7,6 +7,7 @@
   <img alt="PCB: KiCad" src="https://img.shields.io/badge/PCB-KiCad-informational">
   <img alt="Web flasher UI: Deutsch" src="https://img.shields.io/badge/web%20flasher-Deutsch-informational">
   <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-green"></a>
+  <a href="https://discord.gg/M7bQbTjmQw"><img alt="Join TechnikWeber on Discord" src="https://img.shields.io/badge/Discord-TechnikWeber-5865F2?logo=discord&amp;logoColor=white"></a>
 </p>
 
 <p>
